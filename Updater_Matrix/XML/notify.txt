@@ -19,8 +19,14 @@ World-[COLOR cornflowerblue]Omega[/COLOR] 21 [COLOR blue]Έκδοση Build 21.3
 
 - [COLOR orange]Προσθήκες-Διορθώσεις World Build Updater-Tools:[/COLOR] -
 
+- [B]Τελευταία ενημέρωση 8 Δεκεμβρίου 2026:[/B]
+- Αλλαγή συντομεύσεων στα [COLOR silver]MOVIES    TV Series[/COLOR]
+  στην κατηγορία [COLOR white]MOVIES & TV[/COLOR]
+  απο TMDb Helper σε Blacklodge (απο το νέο menu του Manalab)
+- Διάφορες αλλαγές/διορθώσεις
 
-- [B]Τελευταία ενημέρωση 24 Νοεμβρίου 2026:[/B]
+
+- [B]Ενημέρωση 24 Νοεμβρίου:[/B]
 - Αναβάθμιση & βελτίωση της διαδικασίας ενημέρωσης του Build
 - Προσθήκη νέου [B][COLOR orange]Ελέγχου Συστήματος & Δικτύου[/COLOR][/B]
   (Ping, Ταχύτητα, VPN, ISP, Βίντεο & Cache) στο [B]Context Menu[/B] & στο [B]Video OSD[/B]
@@ -31,8 +37,6 @@ World-[COLOR cornflowerblue]Omega[/COLOR] 21 [COLOR blue]Έκδοση Build 21.3
 - Μεγαλύτερο & πιο ευανάγνωστο παράθυρο επιλογής αρχείων ([B]File Browser[/B])
 - Διάφορες αλλαγές/διορθώσεις/προσθήκες στο Skin
 - (Υπομονή με τα updates...)
-
-
 
 
 - [B]Ενημέρωση 29 Οκτωβρίου 2026:[/B]
