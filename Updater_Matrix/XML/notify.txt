@@ -19,7 +19,11 @@ World-[COLOR cornflowerblue]Omega[/COLOR] 21 [COLOR blue]Έκδοση Build 21.3
 
 - [COLOR orange]Προσθήκες-Διορθώσεις World Build Updater-Tools:[/COLOR] -
 
-- [B]Τελευταία ενημέρωση 8 Δεκεμβρίου 2026:[/B]
+
+-  Διάφορες αλλαγές/διορθώσεις/προσθήκες στο Skin
+-  Διάφορες αλλαγές/διορθώσεις/προσθήκες
+
+- [B]Ενημέρωση 8 Δεκεμβρίου 2026:[/B]
 - Αλλαγή συντομεύσεων στα [COLOR silver]MOVIES    TV Series[/COLOR]
   στην κατηγορία [COLOR white]MOVIES & TV[/COLOR]
   απο TMDb Helper σε Blacklodge (απο το νέο menu του Manalab)
