@@ -20,8 +20,10 @@ World-[COLOR cornflowerblue]Omega[/COLOR] 21 [COLOR blue]Έκδοση Build 21.3
 - [COLOR orange]Προσθήκες-Διορθώσεις World Build Updater-Tools:[/COLOR] -
 
 
--  Διάφορες αλλαγές/διορθώσεις/προσθήκες στο Skin
+- [B]Τελευταία  ενημέρωση 8 Δεκεμβρίου 2026:[/B]
+-  Σημαντικές αλλαγές/διορθώσεις/προσθήκες στο Skin
 -  Διάφορες αλλαγές/διορθώσεις/προσθήκες
+
 
 - [B]Ενημέρωση 8 Δεκεμβρίου 2026:[/B]
 - Αλλαγή συντομεύσεων στα [COLOR silver]MOVIES    TV Series[/COLOR]
